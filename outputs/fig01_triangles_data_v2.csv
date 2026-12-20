@@ -1,0 +1,5 @@
+panel,edges,signs,spins,U,minimum,shown
+A,AB BC AC,-1 -1 1,1 -1 1,0,0,1
+B,AB BC AC,1 1 -1,1 1 1,1,1,1
+C,AB BC CD DA AC,-1 -1 1 1 1,1 -1 1 1,0,0,1
+D,AB BC CD DA AC,-1 1 1 1 -1,-1 1 1 1,1,1,1

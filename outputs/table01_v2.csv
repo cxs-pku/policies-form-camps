@@ -1,0 +1,10 @@
+\old{Symbol},\old{Object},Policy interpretation,Main setting,Evidence required
+\old{$s_i$},\old{Policy spin},policy state,"\old{$\{-1,+1\}$}",A binary policy criterion
+\old{$h_i$},\old{Local field},\old{domestic pressure},$0$,Domestic covariates
+\old{$J_{ij}$},\old{Signed coupling},\old{similarity or differentiation pressure},"$\{-1,+1\}$",Independent bilateral observations
+\old{$\beta$},\old{Inverse temperature},response to pressure,$0.5$,Pressure scale and decision opportunities
+$f$,\old{Frustration},minimum conflict,Bounded,Signed network
+$U/M$,Unsatisfied fraction,realized conflict,Measured,Signs and states
+$P_{\rm opp}$,Persistent opposition,persistent disagreement,Measured,Policy histories
+$Q_T$,Pairwise order,stability of relative positions,Measured,Policy histories
+$Q_{\times}$,Order across runs,recurring relative positions,Measured,Independent repeats on the same signed graph

@@ -1,0 +1,10 @@
+Setting,Negative ties (\%),Graphs per size,Assignments,Repeats,Paths
+Main,"0, 15, 30, 45",50,10,10,"46,500"
+Density scan,"5, 10, 20, 25, 35, 40",50,10,10,"90,000"
+Fields $h_i=\pm0.5$,"0, 15, 30, 45",5,3,3,450
+$\beta=0.25$,"0, 15, 30, 45",10,10,5,"4,650"
+$\beta=1$,"0, 15, 30, 45",10,10,5,"4,650"
+Random graphs,"0, 15, 30, 45",10,10,5,"4,650"
+Matched $\beta$ values,"0, 15, 30, 45",10,10,5,"23,250"
+Extension,"0, 15, 30, 45",5,Subset,Subset,120
+Independent graphs,5 to 45 in steps of 5,50,10,10,"135,000"

@@ -1,0 +1,5 @@
+Rule,Condition,Pairs,Observed,Mean,Central 95\%,$p_{+}$
+At least 16 years,Wave totals,"1,740",9.29,0.023,"[0.000, 0.059]",0.0002
+,Transitions,,,8.731,"[7.596, 9.374]",0.2586
+At least 2 of 3,Wave totals,"7,206",45.23,42.820,"[42.684, 43.343]",0.0002
+,Transitions,,,45.183,"[44.567, 45.998]",0.6126
