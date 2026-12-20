@@ -1,0 +1,23 @@
+Compact upload instructions
+
+This deposit includes processed CSV data for the final figures and tables, coded policy inputs, analysis scripts, and 14 final figure PDFs. Full trajectory archives are kept with the project files and are not included here.
+
+Recreate all 14 PDF figures from the included figure CSVs
+
+py -3.14 -B codes/run_all_v2.py draw 01 02 03 04 05 06 07 08 09 10 A1 A2 A3 A4
+
+Rebuild the coded policy-panel analyses from the supplied inputs
+
+py -3.14 -B codes/run_all_v2.py empirical
+
+A complete model simulation from code is available with
+
+py -3.14 -B codes/run_all_v2.py all
+
+The full simulation requires the 64-bit Windows .NET Framework C# compiler and substantial computation. It regenerates the full trajectory outputs. The compact deposit does not contain the saved trajectories required by the archive-replay workflow.
+
+Install Python packages with
+
+py -3.14 -m pip install -r codes/requirements_v2.txt
+
+Coded policy source descriptions, dates, coverage, and retrieval routes are listed in codes/DATA_SOURCES_v2.csv. Provider terms continue to apply.
